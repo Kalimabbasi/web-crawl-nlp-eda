@@ -1,0 +1,22 @@
+# Generated large matrices & intermediate vectors
+*.npy
+*.npz
+tfidf_vectors_*.csv
+tfidf_terms_*.csv
+dtm_vocabulary.csv
+top50_terms_df.csv
+
+# Root-level re-run plot exports (tracked versions live in figures/)
+/*.png
+
+# Jupyter & Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS metadata
+*:Zone.Identifier
+.DS_Store
+Thumbs.db
